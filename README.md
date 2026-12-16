@@ -64,4 +64,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built for the [make.fun](https://make.fun) spot-the-difference bounty. Join make.fun with referral code `p3gwn12d`: https://make.fun/?ref=p3gwn12d
+Built for the [make.fun spot-the-difference bounty](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400). Join make.fun with referral code `p3gwn12d`: https://make.fun/?ref=p3gwn12d
