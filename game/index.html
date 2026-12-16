@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWELVE LANTERNS — a night-festival spot-the-difference atlas</title>
+<meta name="description" content="12 hand-painted festival scenes, 144 hidden differences. Compare ORIGINAL and CHANGED, mark every change before the lanterns burn down. Campaign, Relaxed and Blitz modes, hints, streaks and stars.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="brand">
+      <div id="title">🏮 TWELVE LANTERNS</div>
+      <div id="subtitle">a night-festival atlas · 12 scenes · 144 differences</div>
+    </div>
+    <div id="sceneBox">
+      <div id="sceneName">Scene 12 · Grand Festival Finale</div>
+      <div id="sceneSub">every lantern in the atlas, lit at once</div>
+      <div id="progressStrip" aria-label="scene progress"></div>
+    </div>
+    <div id="stats">
+      <div class="stat big"><span class="lab">FOUND</span><span id="foundCount">0/18</span></div>
+      <div class="stat big"><span class="lab">LEFT</span><span id="leftCount">18</span></div>
+      <div class="stat"><span class="lab">STREAK</span><span id="streak">🔥 ×1</span></div>
+      <div class="stat"><span class="lab">SCORE</span><span id="score">0</span></div>
+    </div>
+    <div id="timerBox">
+      <div id="timerText">⏳ 2:30</div>
+      <div id="timerTrack"><div id="timerBar"></div></div>
+      <div id="bestLine">best 0</div>
+    </div>
+  </header>
+
+  <main id="panels">
+    <section class="panelWrap" id="wrapA">
+      <div class="panelLabel original">ORIGINAL</div>
+      <div class="stage" id="stageA">
+        <canvas id="canvasA" width="640" height="440"></canvas>
+        <canvas id="overlayA" width="640" height="440"></canvas>
+      </div>
+    </section>
+    <div id="vsBadge" aria-hidden="true">VS</div>
+    <section class="panelWrap" id="wrapB">
+      <div class="panelLabel changed">CHANGED · spot the differences</div>
+      <div class="stage" id="stageB">
+        <canvas id="canvasB" width="640" height="440"></canvas>
+        <canvas id="overlayB" width="640" height="440"></canvas>
+      </div>
+    </section>
+    <div id="toast" role="status"></div>
+    <div id="overlayCard" class="hidden">
+      <div id="cardInner">
+        <div id="cardStars">★★★</div>
+        <h1 id="cardTitle">Scene complete!</h1>
+        <p id="cardBody"></p>
+        <div id="cardButtons">
+          <button id="cardPrimary">Next scene →</button>
+          <button id="cardSecondary">Replay scene</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="controls">
+    <div class="ctlGroup" id="modeGroup" role="group" aria-label="mode">
+      <button data-mode="campaign" class="modeBtn active">🏮 Campaign</button>
+      <button data-mode="relaxed" class="modeBtn">🌙 Relaxed · no timer</button>
+      <button data-mode="blitz" class="modeBtn">⚡ Blitz · half time, 2× score</button>
+    </div>
+    <div class="ctlGroup" id="sceneSelect" role="group" aria-label="choose scene"></div>
+    <div class="ctlGroup">
+      <button id="hintBtn">💡 Hint <span class="cost">−5s</span></button>
+      <button id="pauseBtn">⏸ Pause</button>
+      <button id="restartBtn">↻ Restart</button>
+    </div>
+    <div id="keysHelp">click either picture · arrows + Enter mark · Tab switch panel · H hint · P pause · wrong click −3s</div>
+  </footer>
+</div>
+<script src="paint-kit.js"></script>
+<script src="diff-engine.js"></script>
+<script src="scenes-a.js"></script>
+<script src="scenes-b.js"></script>
+<script src="scenes-c.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
