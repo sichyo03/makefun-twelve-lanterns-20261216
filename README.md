@@ -1,6 +1,8 @@
 # 🏮 TWELVE LANTERNS — a night-festival spot-the-difference atlas
 
 [![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounties/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/sichyo03/makefun-twelve-lanterns-20261216/rank.svg)](https://make.fun/bounties/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/sichyo03/makefun-twelve-lanterns-20261216/reward.svg)](https://make.fun/bounties/best-spot-the-difference-game-20261216-0400)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 **12 hand-painted festival scenes. 144 hidden differences. Two huge pictures side by side — ORIGINAL vs CHANGED — and a draining lantern timer.**
